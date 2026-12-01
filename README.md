@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi, I'm Alison! 👋
 
+I am a student exploring my interests in Computer Science and Chemical Engineering.
 <!--
 **alisonoc11-cpu/alisonoc11-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +15,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Currently Exploring
+-Discovering Python fundamentals
+
+-Learning problem solving skills
+
+-Constructing interactive games and tools
+
+-Experimenting with new concepts and challenges
